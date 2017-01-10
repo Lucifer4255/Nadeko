@@ -8,7 +8,6 @@ src/NadekoBot/data/currency_images
 # Created by https://www.gitignore.io/api/visualstudio,visualstudiocode,windows,linux,macos
 
 ### VisualStudioCode ###
-.vscode/*
 !.vscode/settings.json
 !.vscode/tasks.json
 !.vscode/launch.json
@@ -352,3 +351,4 @@ __pycache__/
 
 ### VisualStudio Patch ###
 build/
+config.bat
